@@ -83,13 +83,16 @@ print("Accuracy:",accuracy)
 print("Confusion Matrix:\n",conf_matrix)
 print("Classification Report:\n",classification_rep)
 
-
-
-
-
-
 ```
 <H3>Output:</H3>
+<img width="467" height="367" alt="Screenshot 2026-12-07 134653" src="https://github.com/user-attachments/assets/6135372c-4db7-4e1c-94ba-15c89025142e" />
+
+<img width="447" height="233" alt="Screenshot 2026-12-07 135012" src="https://github.com/user-attachments/assets/2f7c233a-d482-4acc-b0e3-724fa780c505" />
+
+
+
+
+
 
 <H3>Results:</H3>
 Thus, an ANN with MLP is constructed and trained to predict the heart attack using python.
